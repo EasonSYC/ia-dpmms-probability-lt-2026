@@ -221,7 +221,7 @@ The indicator random variable gives an alternative proof of \autoref{thm:inclusi
 
     Hence,
     \[
-        \Prob\pqty{A_1 \cup A_2 \cup \cdots \cup A_n} = \sum_{k = 1}^{n} \sum_{1 \leq i_1 < i_2 < \cdots < i_k \leq n} \Prob\pqty{A_{i_1} \cap A_{i_2} \cap \cdots \cap A_{i_k}}.
+        \Prob\pqty{A_1 \cup A_2 \cup \cdots \cup A_n} = \sum_{k = 1}^{n} \pqty{-1}^{k + 1} \sum_{1 \leq i_1 < i_2 < \cdots < i_k \leq n} \Prob\pqty{A_{i_1} \cap A_{i_2} \cap \cdots \cap A_{i_k}}.
     \]
 \end{proof}
 
@@ -231,7 +231,7 @@ Defining the expectation allows us to define several other important things abou
 
 \begin{definition}[Moment]
     \label{def:moment}%
-    Let \(X\) be a random variable, and \(r \in \NN\). \(\Expt\bqty{X^r}\), i well-defined, is the \term{\(r\)-th moment} of \(X\).
+    Let \(X\) be a random variable, and \(r \in \NN\). \(\Expt\bqty{X^r}\), if well-defined, is the \term{\(r\)-th moment} of \(X\).
 \end{definition}
 
 \begin{definition}[Variance]
